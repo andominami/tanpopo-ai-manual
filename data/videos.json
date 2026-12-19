@@ -4574,5 +4574,21 @@
     "photoFileIds": [
       "1vRLBeWK6ZPxXoG5DNv_-85Xz0v6qBPdX"
     ]
+  },
+  {
+    "id": "form-1797649867261",
+    "title": "訪問ノートPCでの電子カルテ接続方法",
+    "description": "①デスクトップの院内接続をクリック\n②パスワード入力（デスクトップのIDPASS開いてコピペする）\n③コンセント見たいな絵が接続され緑になったらOK\n④カルテ接続で電子カルテ開く\n\nコピー機は訪問のコピー機と受付の大きいコピー機につながってます。\nビジュアルMAXは見れませんが請求書等の印刷はできます。\n\n⚠︎カルテネットワークと普通のネット検索は同時にはできません\n\n問い合わせについて↓\n院内で接続中:メディアリモート\nコンセント（絵）繋がらない:チームビューワでつなぐ",
+    "category": "訪問関連",
+    "recordedDate": "2026-11-18",
+    "submittedBy": "犬飼",
+    "type": "photo",
+    "photoFileIds": [
+      "1YQeaJ5jmAnDoe387EhW3jhaooitc2llg",
+      "1ipaywdXFD3ZVwozjnxlJH2R0RntYuWt9",
+      "1mjGcnKZhZUMFsehPFtJfnjY5lsFs5WBC",
+      "1j6PWFTQxJ6Fd33-PPhSFr4GdC8BtKgfT",
+      "1RvzZPPVEdiBOo7T-qInttZIhUAkz06Kq"
+    ]
   }
 ]
